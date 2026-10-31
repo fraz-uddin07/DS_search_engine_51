@@ -1,0 +1,4 @@
+services:
+  smoke:
+    build: .
+    command: ["pytest", "-q", "tests/test_smoke.py"]
